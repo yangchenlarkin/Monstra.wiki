@@ -1,9 +1,7 @@
-Welcome to the Monstra wiki!
 # 📚 Monstra Wiki Structure Guide
 
 ## 🏠 **Home Page (Wiki Landing)**
 
-```markdown
 # Welcome to Monstra Wiki
 
 Monstra is a high-performance Swift framework for task execution, memory caching, and data management.
@@ -37,12 +35,11 @@ Monstra is a high-performance Swift framework for task execution, memory caching
 - [API Documentation](https://yangchenlarkin.github.io/Monstra/)
 - [GitHub Repository](https://github.com/yangchenlarkin/Monstra)
 - [Issues & Bug Reports](https://github.com/yangchenlarkin/Monstra/issues)
-```
 
 ## 📄 **Individual Wiki Pages**
 
 ### **Installation-Guide**
-```markdown
+
 # Installation Guide
 
 ## Swift Package Manager (Recommended)
@@ -51,13 +48,13 @@ Monstra is a high-performance Swift framework for task execution, memory caching
 1. Open your project in Xcode
 2. Go to **File → Add Package Dependencies**
 3. Enter: `https://github.com/yangchenlarkin/Monstra.git`
-4. Select version: `1.0.0` or `Up to Next Major`
+4. Select version: `0.0.9` or `Up to Next Major`
 5. Click **Add Package**
 
 ### Package.swift
 ```swift
 dependencies: [
-    .package(url: "https://github.com/yangchenlarkin/Monstra.git", from: "1.0.0")
+    .package(url: "https://github.com/yangchenlarkin/Monstra.git", from: "0.0.9")
 ],
 targets: [
     .target(
@@ -71,7 +68,7 @@ targets: [
 
 ### Podfile
 ```ruby
-pod 'Monstra', '~> 1.0'
+pod 'Monstra', '~> 0.0.9'
 ```
 
 Then run:
@@ -91,10 +88,9 @@ import Monstra
 let cache = MemoryCache<String, String>()
 print("Monstra installed successfully!")
 ```
-```
 
 ### **Quick-Start-Tutorial**
-```markdown
+
 # Quick Start Tutorial
 
 ## 5-Minute Integration
@@ -136,10 +132,9 @@ userTask.execute { result in
 - Read the [MonoTask Guide](MonoTask-Guide) for advanced features
 - Check out [Basic Examples](Basic-Examples) for more use cases
 - Learn about [Performance Optimization](Performance-Optimization)
-```
 
 ### **MonoTask-Guide**
-```markdown
+
 # MonoTask Complete Guide
 
 ## Overview
@@ -213,10 +208,9 @@ do {
 2. **Handle errors gracefully** - Always provide error handling
 3. **Choose retry strategies wisely** - Consider your use case
 4. **Monitor cache hit rates** - Use for performance optimization
-```
 
 ### **FAQ**
-```markdown
+
 # Frequently Asked Questions
 
 ## General Questions
@@ -265,10 +259,9 @@ do {
 
 ### Q: Compilation errors with Swift versions
 **A:** Monstra requires Swift 5.5+. Update your Xcode and Swift version.
-```
 
 ### **Performance-Optimization**
-```markdown
+
 # Performance Optimization Guide
 
 ## MonoTask Optimization
@@ -385,7 +378,6 @@ class PerformanceTests: XCTestCase {
         }
     }
 }
-```
 ```
 
 ## 🚀 **How to Create These Pages**
